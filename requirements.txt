@@ -1,0 +1,13 @@
+# OpsLens - LLM 算子测试框架
+# 安装方式: pip install -r requirements.txt
+
+# === 核心依赖 ===
+torch>=2.1.0            # PyTorch: 深度学习框架，提供张量运算和 GPU 加速
+transformers>=4.36.0    # HuggingFace Transformers: 提供预训练模型（如 GPT-2）
+pytest>=7.0.0           # pytest: Python 测试框架，用于编写和运行测试用例
+tabulate>=0.9.0         # tabulate: 将数据格式化为漂亮的表格输出
+
+# === 引擎端到端对比（可选，在云 GPU 上安装） ===
+# vllm>=0.4.0           # vLLM: 高性能推理引擎（需要 GPU）
+# sglang[all]>=0.2.0    # SGLang: 高性能推理引擎（需要 GPU）
+requests>=2.28.0        # requests: HTTP 客户端，用于 API 压测
